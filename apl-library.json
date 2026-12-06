@@ -1,0 +1,20 @@
+{
+  "name": "ipytree",
+  "package": "ipytree",
+  "version": "1.0.0",
+  "title": "مكتبة ipytree — مكتبة ipytree للغة APL للغة APL",
+  "description": "مكتبة ipytree للغة APL. كلمات عربية للغة APL تلف حزمة ipytree.",
+  "entry": "ipytree_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipytree"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipytree"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipytree"
+}
